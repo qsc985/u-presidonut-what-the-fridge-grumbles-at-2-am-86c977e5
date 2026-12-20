@@ -6,7 +6,7 @@ in the refrigerator's own cold, put-upon voice — a grudge, not a snack list.
 
 from pathlib import Path
 
-# The fridge keeps receipts — and its own light was the witness.
+# The fridge keeps careful receipts — and its own light was the witness.
 # Petty, specific, and over before the door seal sighs shut.
 LINE = (
     "2 AM again, interrogating me about the missing cake — "
